@@ -90,6 +90,3 @@ The Streamlit dashboard provides:
 
 ---
 
-## Author
-
-Aaditi Potey
